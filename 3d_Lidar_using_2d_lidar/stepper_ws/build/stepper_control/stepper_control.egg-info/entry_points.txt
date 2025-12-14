@@ -1,0 +1,5 @@
+[console_scripts]
+Two_Stepper_Control = stepper_control.Two_Stepper_Control:main
+stepper1 = stepper_control.stepper1:main
+stepper_pub = stepper_control.stepper_pub:main
+

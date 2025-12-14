@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Car Card Dashboard</title>
+  <meta name="viewport" content="width=800, height=480, user-scalable=no">
+  <style>
+    html, body {
+      width: 800px; height: 480px; margin: 0; padding: 0;
+      background: #181c24; color: #fff; font-family: 'Segoe UI', Arial, sans-serif;
+      overflow: hidden;
+      touch-action: manipulation;
+    }
+    .main-area {
+      width: 800px; height: 480px;
+      display: flex; flex-direction: column; justify-content: center; align-items: center;
+    }
+    .cards-flex {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 32px 28px;
+      justify-content: center;
+      align-items: center;
+      width: 800px;
+      height: 430px;
+      padding-top: 18px;
+    }
+    .card {
+      width: 180px; height: 165px;
+      background: linear-gradient(150deg, #222a38 80%, #26314a 100%);
+      border-radius: 23px;
+      box-shadow: 0 4px 18px #0008, 0 1.5px 2.5px #1a2230;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      cursor: pointer; user-select: none; position: relative; overflow: hidden;
+      transition: transform 0.13s, box-shadow 0.17s;
+      will-change: transform;
+    }
+    .card .icon {
+      font-size: 2.75em; margin-bottom: 0.32em; transition: filter 0.22s;
+    }
+    .card .label {
+      font-size: 1.12em; letter-spacing: 0.02em; color: #e7eaff; text-align: center;
+    }
+    .card.active .icon, .card.active .label {
+      color: #17ff66; filter: drop-shadow(0 0 6px #13f99a88);
+    }
+    .card.warning .icon, .card.warning .label {
+      color: #ff4b4b; filter: drop-shadow(0 0 7px #ff444488);
+    }
+    .card:active, .card.animated {
+      transform: scale(1.07);
+      box-shadow: 0 8px 32px #00ffa899, 0 4px 12px #111a;
+    }
+    .card .ripple {
+      position: absolute; border-radius: 50%; background: rgba(32,255,180,0.16);
+      pointer-events: none; animation: ripple-effect 0.47s cubic-bezier(.1,.7,.7,1) forwards;
+      width: 10px; height: 10px; left: 50%; top: 50%; transform: translate(-50%,-50%);
+    }
+    @keyframes ripple-effect {
+      0% { opacity: 1; transform: translate(-50%,-50%) scale(1);}
+      100% { opacity: 0.01; transform: translate(-50%,-50%) scale(18);}
+    }
+    #camera-modal {
+      display: none;
+      position: fixed; left: 0; top: 0; width: 800px; height: 480px;
+      background: #111f;
+      z-index: 111;
+      align-items: center; justify-content: center; flex-direction: column;
+    }
+    #camera-modal.active { display: flex; }
+    #camera-stream {
+      width: 800px; height: 480px; object-fit: cover; border-radius: 0;
+      box-shadow: 0 0 64px #000a;
+      border: none;
+    }
+    #close-cam-btn {
+      position: absolute; top: 15px; right: 24px;
+      background: #151b22; color: #fff; border: 0; border-radius: 16px;
+      font-size: 1.9em; padding: 7px 24px;
+      box-shadow: 0 2px 14px #0007; cursor: pointer; opacity: .89;
+      transition: background 0.13s;
+      z-index: 2;
+    }
+    #close-cam-btn:active { background: #292a35; }
+  </style>
+</head>
+<body>
+<div class="main-area" id="main-ui">
+  <div class="cards-flex">
+    <div class="card" id="card-lights">
+      <span class="icon" id="icon-lights">💡</span>
+      <span class="label">Headlights</span>
+    </div>
+    <div class="card" id="card-hazard">
+      <span class="icon" id="icon-hazard">🚨</span>
+      <span class="label">Hazard</span>
+    </div>
+    <div class="card" id="card-left">
+      <span class="icon" id="icon-left">⬅️</span>
+      <span class="label">Left Signal</span>
+    </div>
+    <div class="card" id="card-right">
+      <span class="icon" id="icon-right">➡️</span>
+      <span class="label">Right Signal</span>
+    </div>
+    <div class="card" id="card-drive">
+      <span class="icon">🕹️</span>
+      <span class="label">Drive Control</span>
+    </div>
+    <div class="card" id="card-data">
+      <span class="icon">📊</span>
+      <span class="label">Car Data</span>
+    </div>
+    <div class="card" id="card-camera">
+      <span class="icon">📷</span>
+      <span class="label">Front Camera</span>
+    </div>
+  </div>
+</div>
+<!-- Camera Modal -->
+<div id="camera-modal">
+  <button id="close-cam-btn">⨉</button>
+  <img id="camera-stream" src="/video_feed" alt="Camera Stream"/>
+</div>
+<script>
+  // Card click animation with ripple
+  function animateCard(card, event) {
+    card.classList.add('animated');
+    setTimeout(() => card.classList.remove('animated'), 180);
+    // Ripple
+    let ripple = document.createElement('span');
+    ripple.className = 'ripple';
+    let rect = card.getBoundingClientRect();
+    let x = event ? event.clientX - rect.left : card.offsetWidth/2;
+    let y = event ? event.clientY - rect.top : card.offsetHeight/2;
+    ripple.style.left = x + 'px';
+    ripple.style.top = y + 'px';
+    card.appendChild(ripple);
+    setTimeout(() => ripple.remove(), 480);
+  }
+
+  // State
+  let state = { lights: false, hazard: false, left: false, right: false };
+
+  function toggleCard(card, key, icon) {
+    state[key] = !state[key];
+    card.classList.toggle('active', state[key]);
+  }
+
+  document.getElementById('card-lights').addEventListener('click', function(e) {
+    animateCard(this, e); toggleCard(this, 'lights', 'icon-lights');
+  });
+  document.getElementById('card-hazard').addEventListener('click', function(e) {
+    animateCard(this, e); toggleCard(this, 'hazard', 'icon-hazard');
+    this.classList.toggle('warning', state.hazard);
+  });
+  document.getElementById('card-left').addEventListener('click', function(e) {
+    animateCard(this, e);
+    state.left = !state.left; state.right = false;
+    this.classList.toggle('active', state.left);
+    document.getElementById('card-right').classList.remove('active');
+  });
+  document.getElementById('card-right').addEventListener('click', function(e) {
+    animateCard(this, e);
+    state.right = !state.right; state.left = false;
+    this.classList.toggle('active', state.right);
+    document.getElementById('card-left').classList.remove('active');
+  });
+
+  // Camera modal
+  document.getElementById('card-camera').addEventListener('click', function(e) {
+    animateCard(this, e);
+    document.getElementById('main-ui').style.display = 'none';
+    document.getElementById('camera-modal').classList.add('active');
+  });
+  document.getElementById('close-cam-btn').addEventListener('click', function(e) {
+    document.getElementById('camera-modal').classList.remove('active');
+    document.getElementById('main-ui').style.display = 'flex';
+  });
+
+  // Drive and Data cards (stub)
+  document.getElementById('card-drive').addEventListener('click', function(e) {
+    animateCard(this, e);
+    alert('Drive Control: Implement your drive UI here!');
+  });
+  document.getElementById('card-data').addEventListener('click', function(e) {
+    animateCard(this, e);
+    alert('Car Data: Implement your data UI here!');
+  });
+</script>
+</body>
+</html>

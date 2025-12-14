@@ -1,0 +1,39 @@
+[1.376s] Invoking command in '/home/ae-programmer/new/Full_Project/src/vision_nodes': PYTHONPATH=/home/ae-programmer/new/Full_Project/build/vision_nodes/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ae-programmer/new/Full_Project/install/vision_nodes/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vision_nodes build --build-base /home/ae-programmer/new/Full_Project/build/vision_nodes/build install --record /home/ae-programmer/new/Full_Project/build/vision_nodes/install.log --single-version-externally-managed install_data
+[1.608s] /home/ae-programmer/.local/lib/python3.10/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[1.608s]   warnings.warn(msg)
+[1.819s] running egg_info
+[1.854s] creating ../../build/vision_nodes/vision_nodes.egg-info
+[1.854s] writing ../../build/vision_nodes/vision_nodes.egg-info/PKG-INFO
+[1.855s] writing dependency_links to ../../build/vision_nodes/vision_nodes.egg-info/dependency_links.txt
+[1.855s] writing entry points to ../../build/vision_nodes/vision_nodes.egg-info/entry_points.txt
+[1.855s] writing requirements to ../../build/vision_nodes/vision_nodes.egg-info/requires.txt
+[1.855s] writing top-level names to ../../build/vision_nodes/vision_nodes.egg-info/top_level.txt
+[1.855s] writing manifest file '../../build/vision_nodes/vision_nodes.egg-info/SOURCES.txt'
+[1.926s] reading manifest file '../../build/vision_nodes/vision_nodes.egg-info/SOURCES.txt'
+[1.927s] writing manifest file '../../build/vision_nodes/vision_nodes.egg-info/SOURCES.txt'
+[1.927s] running build
+[1.927s] running build_py
+[1.927s] creating /home/ae-programmer/new/Full_Project/build/vision_nodes/build/lib/vision_nodes
+[1.928s] copying vision_nodes/traffic_sign_node.py -> /home/ae-programmer/new/Full_Project/build/vision_nodes/build/lib/vision_nodes
+[1.928s] copying vision_nodes/face_detection_node.py -> /home/ae-programmer/new/Full_Project/build/vision_nodes/build/lib/vision_nodes
+[1.928s] copying vision_nodes/__init__.py -> /home/ae-programmer/new/Full_Project/build/vision_nodes/build/lib/vision_nodes
+[1.928s] running install
+[1.935s] running install_lib
+[1.970s] creating /home/ae-programmer/new/Full_Project/install/vision_nodes/lib/python3.10/site-packages/vision_nodes
+[1.970s] copying /home/ae-programmer/new/Full_Project/build/vision_nodes/build/lib/vision_nodes/traffic_sign_node.py -> /home/ae-programmer/new/Full_Project/install/vision_nodes/lib/python3.10/site-packages/vision_nodes
+[1.970s] copying /home/ae-programmer/new/Full_Project/build/vision_nodes/build/lib/vision_nodes/face_detection_node.py -> /home/ae-programmer/new/Full_Project/install/vision_nodes/lib/python3.10/site-packages/vision_nodes
+[1.970s] copying /home/ae-programmer/new/Full_Project/build/vision_nodes/build/lib/vision_nodes/__init__.py -> /home/ae-programmer/new/Full_Project/install/vision_nodes/lib/python3.10/site-packages/vision_nodes
+[1.971s] byte-compiling /home/ae-programmer/new/Full_Project/install/vision_nodes/lib/python3.10/site-packages/vision_nodes/traffic_sign_node.py to traffic_sign_node.cpython-310.pyc
+[1.972s] byte-compiling /home/ae-programmer/new/Full_Project/install/vision_nodes/lib/python3.10/site-packages/vision_nodes/face_detection_node.py to face_detection_node.cpython-310.pyc
+[1.973s] byte-compiling /home/ae-programmer/new/Full_Project/install/vision_nodes/lib/python3.10/site-packages/vision_nodes/__init__.py to __init__.cpython-310.pyc
+[1.973s] running install_data
+[1.973s] creating /home/ae-programmer/new/Full_Project/install/vision_nodes/share/ament_index/resource_index/packages
+[1.974s] copying resource/vision_nodes -> /home/ae-programmer/new/Full_Project/install/vision_nodes/share/ament_index/resource_index/packages
+[1.974s] copying package.xml -> /home/ae-programmer/new/Full_Project/install/vision_nodes/share/vision_nodes
+[1.974s] running install_egg_info
+[2.010s] Copying ../../build/vision_nodes/vision_nodes.egg-info to /home/ae-programmer/new/Full_Project/install/vision_nodes/lib/python3.10/site-packages/vision_nodes-0.0.0-py3.10.egg-info
+[2.011s] running install_scripts
+[2.269s] Installing face_detection_node script to /home/ae-programmer/new/Full_Project/install/vision_nodes/lib/vision_nodes
+[2.269s] Installing traffic_sign_node script to /home/ae-programmer/new/Full_Project/install/vision_nodes/lib/vision_nodes
+[2.269s] writing list of installed files to '/home/ae-programmer/new/Full_Project/build/vision_nodes/install.log'
+[2.297s] Invoked command in '/home/ae-programmer/new/Full_Project/src/vision_nodes' returned '0': PYTHONPATH=/home/ae-programmer/new/Full_Project/build/vision_nodes/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ae-programmer/new/Full_Project/install/vision_nodes/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vision_nodes build --build-base /home/ae-programmer/new/Full_Project/build/vision_nodes/build install --record /home/ae-programmer/new/Full_Project/build/vision_nodes/install.log --single-version-externally-managed install_data

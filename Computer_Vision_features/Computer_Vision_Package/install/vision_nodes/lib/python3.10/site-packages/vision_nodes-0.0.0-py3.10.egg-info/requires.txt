@@ -1,0 +1,6 @@
+setuptools
+opencv-python
+ultralytics
+pyttsx3
+mediapipe
+numpy

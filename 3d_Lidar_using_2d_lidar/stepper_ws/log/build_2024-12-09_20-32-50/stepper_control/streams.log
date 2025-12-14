@@ -1,0 +1,35 @@
+[0.697s] Invoking command in '/home/nourhan/stepper_ws/src/stepper_control': PYTHONPATH=/home/nourhan/stepper_ws/build/stepper_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nourhan/stepper_ws/install/stepper_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/stepper_control build --build-base /home/nourhan/stepper_ws/build/stepper_control/build install --record /home/nourhan/stepper_ws/build/stepper_control/install.log --single-version-externally-managed install_data
+[0.926s] running egg_info
+[0.926s] writing ../../build/stepper_control/stepper_control.egg-info/PKG-INFO
+[0.935s] writing dependency_links to ../../build/stepper_control/stepper_control.egg-info/dependency_links.txt
+[0.935s] writing entry points to ../../build/stepper_control/stepper_control.egg-info/entry_points.txt
+[0.935s] writing requirements to ../../build/stepper_control/stepper_control.egg-info/requires.txt
+[0.935s] writing top-level names to ../../build/stepper_control/stepper_control.egg-info/top_level.txt
+[0.938s] reading manifest file '../../build/stepper_control/stepper_control.egg-info/SOURCES.txt'
+[0.939s] writing manifest file '../../build/stepper_control/stepper_control.egg-info/SOURCES.txt'
+[0.939s] running build
+[0.939s] running build_py
+[0.939s] copying stepper_control/two_stepper1.py -> /home/nourhan/stepper_ws/build/stepper_control/build/lib/stepper_control
+[0.939s] copying stepper_control/stepper_pub.py -> /home/nourhan/stepper_ws/build/stepper_control/build/lib/stepper_control
+[0.940s] copying stepper_control/stepper1.py -> /home/nourhan/stepper_ws/build/stepper_control/build/lib/stepper_control
+[0.940s] copying stepper_control/Two_Stepper_Control.py -> /home/nourhan/stepper_ws/build/stepper_control/build/lib/stepper_control
+[0.941s] running install
+[0.941s] running install_lib
+[0.942s] copying /home/nourhan/stepper_ws/build/stepper_control/build/lib/stepper_control/two_stepper1.py -> /home/nourhan/stepper_ws/install/stepper_control/lib/python3.10/site-packages/stepper_control
+[0.942s] copying /home/nourhan/stepper_ws/build/stepper_control/build/lib/stepper_control/stepper_pub.py -> /home/nourhan/stepper_ws/install/stepper_control/lib/python3.10/site-packages/stepper_control
+[0.942s] copying /home/nourhan/stepper_ws/build/stepper_control/build/lib/stepper_control/stepper1.py -> /home/nourhan/stepper_ws/install/stepper_control/lib/python3.10/site-packages/stepper_control
+[0.942s] copying /home/nourhan/stepper_ws/build/stepper_control/build/lib/stepper_control/Two_Stepper_Control.py -> /home/nourhan/stepper_ws/install/stepper_control/lib/python3.10/site-packages/stepper_control
+[0.943s] byte-compiling /home/nourhan/stepper_ws/install/stepper_control/lib/python3.10/site-packages/stepper_control/two_stepper1.py to two_stepper1.cpython-310.pyc
+[0.944s] byte-compiling /home/nourhan/stepper_ws/install/stepper_control/lib/python3.10/site-packages/stepper_control/stepper_pub.py to stepper_pub.cpython-310.pyc
+[0.944s] Sorry: TabError: inconsistent use of tabs and spaces in indentation (stepper_pub.py, line 33)
+[0.944s] byte-compiling /home/nourhan/stepper_ws/install/stepper_control/lib/python3.10/site-packages/stepper_control/stepper1.py to stepper1.cpython-310.pyc
+[0.945s] byte-compiling /home/nourhan/stepper_ws/install/stepper_control/lib/python3.10/site-packages/stepper_control/Two_Stepper_Control.py to Two_Stepper_Control.cpython-310.pyc
+[0.946s] running install_data
+[0.946s] running install_egg_info
+[0.949s] removing '/home/nourhan/stepper_ws/install/stepper_control/lib/python3.10/site-packages/stepper_control-0.0.0-py3.10.egg-info' (and everything under it)
+[0.949s] Copying ../../build/stepper_control/stepper_control.egg-info to /home/nourhan/stepper_ws/install/stepper_control/lib/python3.10/site-packages/stepper_control-0.0.0-py3.10.egg-info
+[0.950s] running install_scripts
+[0.968s] Installing stepper1 script to /home/nourhan/stepper_ws/install/stepper_control/lib/stepper_control
+[0.969s] Installing stepper_pub script to /home/nourhan/stepper_ws/install/stepper_control/lib/stepper_control
+[0.969s] writing list of installed files to '/home/nourhan/stepper_ws/build/stepper_control/install.log'
+[0.992s] Invoked command in '/home/nourhan/stepper_ws/src/stepper_control' returned '0': PYTHONPATH=/home/nourhan/stepper_ws/build/stepper_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nourhan/stepper_ws/install/stepper_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/stepper_control build --build-base /home/nourhan/stepper_ws/build/stepper_control/build install --record /home/nourhan/stepper_ws/build/stepper_control/install.log --single-version-externally-managed install_data

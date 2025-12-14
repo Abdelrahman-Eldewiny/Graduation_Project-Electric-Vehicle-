@@ -1,0 +1,18 @@
+Metadata-Version: 2.4
+Name: vision_nodes
+Version: 0.0.0
+Summary: Vision nodes for traffic sign recognition and face/eye detection
+Maintainer: ae-programmer
+Maintainer-email: ae-programmer@todo.todo
+License: Apache License 2.0
+Requires-Dist: setuptools
+Requires-Dist: opencv-python
+Requires-Dist: ultralytics
+Requires-Dist: pyttsx3
+Requires-Dist: mediapipe
+Requires-Dist: numpy
+Dynamic: license
+Dynamic: maintainer
+Dynamic: maintainer-email
+Dynamic: requires-dist
+Dynamic: summary

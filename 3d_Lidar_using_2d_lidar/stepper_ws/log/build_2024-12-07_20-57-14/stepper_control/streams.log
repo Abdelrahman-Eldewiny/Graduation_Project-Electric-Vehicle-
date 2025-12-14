@@ -1,0 +1,33 @@
+[0.721s] Invoking command in '/home/nourhan/stepper_ws/src/stepper_control': PYTHONPATH=/home/nourhan/stepper_ws/build/stepper_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nourhan/stepper_ws/install/stepper_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/stepper_control build --build-base /home/nourhan/stepper_ws/build/stepper_control/build install --record /home/nourhan/stepper_ws/build/stepper_control/install.log --single-version-externally-managed install_data
+[0.958s] running egg_info
+[0.958s] creating ../../build/stepper_control/stepper_control.egg-info
+[0.958s] writing ../../build/stepper_control/stepper_control.egg-info/PKG-INFO
+[0.959s] writing dependency_links to ../../build/stepper_control/stepper_control.egg-info/dependency_links.txt
+[0.959s] writing entry points to ../../build/stepper_control/stepper_control.egg-info/entry_points.txt
+[0.959s] writing requirements to ../../build/stepper_control/stepper_control.egg-info/requires.txt
+[0.959s] writing top-level names to ../../build/stepper_control/stepper_control.egg-info/top_level.txt
+[0.959s] writing manifest file '../../build/stepper_control/stepper_control.egg-info/SOURCES.txt'
+[0.961s] reading manifest file '../../build/stepper_control/stepper_control.egg-info/SOURCES.txt'
+[0.962s] writing manifest file '../../build/stepper_control/stepper_control.egg-info/SOURCES.txt'
+[0.962s] running build
+[0.962s] running build_py
+[0.962s] creating /home/nourhan/stepper_ws/build/stepper_control/build
+[0.962s] creating /home/nourhan/stepper_ws/build/stepper_control/build/lib
+[0.962s] creating /home/nourhan/stepper_ws/build/stepper_control/build/lib/stepper_control
+[0.962s] copying stepper_control/__init__.py -> /home/nourhan/stepper_ws/build/stepper_control/build/lib/stepper_control
+[0.963s] running install
+[0.963s] running install_lib
+[0.964s] creating /home/nourhan/stepper_ws/install/stepper_control/lib/python3.10/site-packages/stepper_control
+[0.964s] copying /home/nourhan/stepper_ws/build/stepper_control/build/lib/stepper_control/__init__.py -> /home/nourhan/stepper_ws/install/stepper_control/lib/python3.10/site-packages/stepper_control
+[0.964s] byte-compiling /home/nourhan/stepper_ws/install/stepper_control/lib/python3.10/site-packages/stepper_control/__init__.py to __init__.cpython-310.pyc
+[0.964s] running install_data
+[0.965s] creating /home/nourhan/stepper_ws/install/stepper_control/share/ament_index
+[0.965s] creating /home/nourhan/stepper_ws/install/stepper_control/share/ament_index/resource_index
+[0.965s] creating /home/nourhan/stepper_ws/install/stepper_control/share/ament_index/resource_index/packages
+[0.965s] copying resource/stepper_control -> /home/nourhan/stepper_ws/install/stepper_control/share/ament_index/resource_index/packages
+[0.965s] copying package.xml -> /home/nourhan/stepper_ws/install/stepper_control/share/stepper_control
+[0.965s] running install_egg_info
+[0.968s] Copying ../../build/stepper_control/stepper_control.egg-info to /home/nourhan/stepper_ws/install/stepper_control/lib/python3.10/site-packages/stepper_control-0.0.0-py3.10.egg-info
+[0.969s] running install_scripts
+[0.988s] writing list of installed files to '/home/nourhan/stepper_ws/build/stepper_control/install.log'
+[1.011s] Invoked command in '/home/nourhan/stepper_ws/src/stepper_control' returned '0': PYTHONPATH=/home/nourhan/stepper_ws/build/stepper_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nourhan/stepper_ws/install/stepper_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/stepper_control build --build-base /home/nourhan/stepper_ws/build/stepper_control/build install --record /home/nourhan/stepper_ws/build/stepper_control/install.log --single-version-externally-managed install_data

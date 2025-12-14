@@ -1,0 +1,105 @@
+.monitoring-above-nav-bg {
+  width: 100vw;
+  background: radial-gradient(ellipse at 50% 55%, #17212b 60%, #101820 100%);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* height set inline from JS to fill above nav bar */
+}
+
+/* Vertically center the area in the space above the nav bar */
+.monitoring-above-nav-center {
+  flex: 1 0 auto;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* vertical centering */
+  align-items: center;
+  height: 100%;
+}
+
+/* The two-row area itself */
+.monitoring-above-nav-area {
+  width: 100vw;
+  max-width: 1100px;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(40px, 9vh, 100px); /* vertical space between rows */
+  /* area is vertically centered by parent flex */
+  padding: 0 3vw;
+}
+
+/* Each row with even spacing of buttons (including at the ends) */
+.monitoring-above-nav-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 100%;
+  gap: 0;
+}
+
+/* Big, round, touch-friendly buttons */
+.monitoring-above-nav-btn {
+  background: linear-gradient(135deg, #232d33 70%, #181f24 100%);
+  border: none;
+  outline: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 32px #43b5d522;
+  transition: background 0.14s, color 0.15s, box-shadow 0.15s, transform 0.12s;
+  cursor: pointer;
+  padding: 0;
+  opacity: 0.98;
+  min-width: 44px;
+  min-height: 44px;
+  max-width: 128px;
+  max-height: 128px;
+}
+
+.monitoring-above-nav-btn:active,
+.monitoring-above-nav-btn:focus {
+  outline: none;
+  box-shadow: 0 4px 42px #43b5d566;
+}
+
+.monitoring-above-nav-btn-hazard.active,
+.monitoring-above-nav-btn-hazard:active,
+.monitoring-above-nav-btn-hazard:focus,
+.monitoring-above-nav-btn-hazard:hover {
+  background: linear-gradient(135deg, #ff2b2b 85%, #b00000 100%);
+  color: #fff;
+  box-shadow: 0 4px 62px #ff222277, 0 1px 12px #ff222266;
+  transform: scale(1.13);
+}
+
+/* Responsive: shrink everything smoothly */
+@media (max-width: 900px), (max-height: 600px) {
+  .monitoring-above-nav-area {
+    max-width: 99vw;
+    gap: clamp(18px, 6vh, 40px);
+    padding: 0 2vw;
+  }
+  .monitoring-above-nav-btn {
+    min-width: 32px;
+    min-height: 32px;
+    max-width: 82px;
+    max-height: 82px;
+  }
+}
+
+@media (max-width: 600px), (max-height: 400px) {
+  .monitoring-above-nav-area {
+    gap: clamp(7px, 2.8vh, 20px);
+    padding: 0 1vw;
+  }
+  .monitoring-above-nav-btn {
+    min-width: 22px;
+    min-height: 22px;
+    max-width: 54px;
+    max-height: 54px;
+  }
+}

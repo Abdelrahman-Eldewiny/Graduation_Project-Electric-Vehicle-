@@ -1,0 +1,2 @@
+[console_scripts]
+lidar_3d_mapper = lidar_3d_mapper_pkg.lidar_3d_mapper:main

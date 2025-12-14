@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Poppins:wght@500;700&family=Quicksand:wght@500;700&display=swap');
+
+body, #root {
+  overflow-x: hidden;
+}
+
+
+body, #root, .app-main {
+  width: 100vw;
+  height: 100vh;
+  background: #000;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', 'Arial Rounded MT Bold', Arial, sans-serif;
+  overflow: hidden;
+}
+
+.navbar .nav-btn {
+  transition: 
+    color 0.25s,
+    transform 0.25s,
+    box-shadow 0.25s;
+}
+.navbar .nav-btn:hover, .navbar .nav-btn.selected {
+  color: #fff !important;
+  transform: scale(1.12);
+  box-shadow: 0 4px 16px #43b5d590;
+  background: linear-gradient(90deg, #43b5d5cc 10%, #181818 90%);
+  border-radius: 12px;
+}
+
+

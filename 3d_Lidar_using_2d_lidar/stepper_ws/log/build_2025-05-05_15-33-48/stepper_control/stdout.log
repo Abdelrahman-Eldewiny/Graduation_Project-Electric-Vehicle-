@@ -1,0 +1,24 @@
+running egg_info
+writing ../../build/stepper_control/stepper_control.egg-info/PKG-INFO
+writing dependency_links to ../../build/stepper_control/stepper_control.egg-info/dependency_links.txt
+writing entry points to ../../build/stepper_control/stepper_control.egg-info/entry_points.txt
+writing requirements to ../../build/stepper_control/stepper_control.egg-info/requires.txt
+writing top-level names to ../../build/stepper_control/stepper_control.egg-info/top_level.txt
+reading manifest file '../../build/stepper_control/stepper_control.egg-info/SOURCES.txt'
+writing manifest file '../../build/stepper_control/stepper_control.egg-info/SOURCES.txt'
+running build
+running build_py
+copying stepper_control/Two_Stepper_Control.py -> /home/Pi/stepper_ws/build/stepper_control/build/lib/stepper_control
+running install
+running install_lib
+copying /home/Pi/stepper_ws/build/stepper_control/build/lib/stepper_control/Two_Stepper_Control.py -> /home/Pi/stepper_ws/install/stepper_control/lib/python3.10/site-packages/stepper_control
+byte-compiling /home/Pi/stepper_ws/install/stepper_control/lib/python3.10/site-packages/stepper_control/Two_Stepper_Control.py to Two_Stepper_Control.cpython-310.pyc
+running install_data
+running install_egg_info
+removing '/home/Pi/stepper_ws/install/stepper_control/lib/python3.10/site-packages/stepper_control-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/stepper_control/stepper_control.egg-info to /home/Pi/stepper_ws/install/stepper_control/lib/python3.10/site-packages/stepper_control-0.0.0-py3.10.egg-info
+running install_scripts
+Installing Two_Stepper_Control script to /home/Pi/stepper_ws/install/stepper_control/lib/stepper_control
+Installing stepper1 script to /home/Pi/stepper_ws/install/stepper_control/lib/stepper_control
+Installing stepper_pub script to /home/Pi/stepper_ws/install/stepper_control/lib/stepper_control
+writing list of installed files to '/home/Pi/stepper_ws/build/stepper_control/install.log'

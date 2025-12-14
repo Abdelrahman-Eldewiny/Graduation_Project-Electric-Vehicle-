@@ -1,0 +1,4 @@
+[console_scripts]
+face_detection_node = vision_nodes.face_detection_node:main
+gui_node = vision_nodes.smart_gui_node:main
+traffic_sign_node = vision_nodes.traffic_sign_node:main
